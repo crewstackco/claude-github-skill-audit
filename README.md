@@ -46,6 +46,10 @@ git clone https://github.com/crewstackco/claude-skill-audit.git
 cp -r claude-skill-audit/skill-audit ~/.claude/skills/
 ```
 
+### No install option
+
+Don't want to install anything? Open `skill-audit/SKILL.md` and the 2 files in `skill-audit/references` on this page, copy all 3, and paste them into a new Claude chat with the files of the skill you want checked. Claude follows the same 8 checks without anything being added to your computer.
+
 ## Use it
 
 Upload the skill you want to check (a ZIP, the folder's files, or a GitHub link if Claude can browse), then ask:
