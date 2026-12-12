@@ -6,6 +6,8 @@ Most people find a skill on GitHub and install it straight away. A skill can car
 
 By Warigo Nganga, founder of [CrewStackCo AI training](https://www.crewstackco.com?utm_source=github&utm_medium=readme&utm_campaign=claude-skill-audit).
 
+**Want the next free AI skill in your inbox?** [Subscribe to my newsletter](https://warigonganga.substack.com/subscribe) for practical AI at work tips.
+
 ## What it checks
 
 1. **Check the source.** Who published it, commit history, issues, README and license.
