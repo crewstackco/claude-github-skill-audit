@@ -1,12 +1,28 @@
-# Claude Skill Audit
+# Claude GitHub Skill Audit
 
-A free Claude skill that audits other Claude skills and plugins before you install them.
+**Found a Claude skill on GitHub? Audit it before you install it.**
+
+A free Claude skill that checks any skill or plugin you did not build (from GitHub, a marketplace, a coworker or a download) before it goes anywhere near your files.
+
+<p>
+  <a href="https://www.linkedin.com/in/warigo-nganga-mba-2b02a35/"><img src="assets/linkedin.svg" height="22" alt="LinkedIn"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/warigo-nganga-mba-2b02a35/"><b>Follow me on LinkedIn</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://warigonganga.substack.com/subscribe"><img src="assets/substack.svg" height="22" alt="Substack"></a>&nbsp;
+  <a href="https://warigonganga.substack.com/subscribe"><b>Subscribe on Substack</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.crewstackco.com?utm_source=github&utm_medium=readme&utm_campaign=claude-github-skill-audit"><img src="assets/crewstack.png" height="22" alt="CrewStackCo"></a>&nbsp;
+  <a href="https://www.crewstackco.com?utm_source=github&utm_medium=readme&utm_campaign=claude-github-skill-audit"><b>crewstackco.com</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.crewstackco.com/book?utm_source=github&utm_medium=readme&utm_campaign=claude-github-skill-audit"><img src="assets/calendar.svg" height="22" alt="Book a call"></a>&nbsp;
+  <a href="https://www.crewstackco.com/book?utm_source=github&utm_medium=readme&utm_campaign=claude-github-skill-audit"><b>Book a free call</b></a>
+</p>
 
 Most people find a skill on GitHub and install it straight away. A skill can carry scripts, and Anthropic says those scripts run with full access to your environment. This skill walks Claude through the 8 checks from Anthropic's own review checklist and gives you a plain-English report with a verdict: Install, Install after changes, Don't install, or Incomplete.
 
-By Warigo Nganga, founder of [CrewStackCo AI training](https://www.crewstackco.com?utm_source=github&utm_medium=readme&utm_campaign=claude-skill-audit).
+By Warigo Nganga, founder of [CrewStackCo AI training](https://www.crewstackco.com?utm_source=github&utm_medium=readme&utm_campaign=claude-github-skill-audit).
 
-**Want the next free AI skill in your inbox?** [Subscribe to my newsletter](https://warigonganga.substack.com/subscribe) for practical AI at work tips.
+<p><a href="https://warigonganga.substack.com/subscribe"><img src="assets/substack.svg" height="18" alt="Substack"></a>&nbsp; <b>Want the next free AI skill in your inbox?</b> <a href="https://warigonganga.substack.com/subscribe">Subscribe to my newsletter</a> for practical AI at work tips.</p>
 
 ## What it checks
 
@@ -44,8 +60,8 @@ skill-audit/
 ### In Claude Code
 
 ```
-git clone https://github.com/crewstackco/claude-skill-audit.git
-cp -r claude-skill-audit/skill-audit ~/.claude/skills/
+git clone https://github.com/crewstackco/claude-github-skill-audit.git
+cp -r claude-github-skill-audit/skill-audit ~/.claude/skills/
 ```
 
 ### No install option
@@ -68,4 +84,20 @@ This skill helps you read another skill. You still make the call.
 
 ## Want your team using Claude skills safely?
 
-I run Claude, ChatGPT, Microsoft Copilot, Copilot Studio, Google Gemini and Perplexity training for teams and small businesses, build skills and automations that are safe to run, and coach individuals 1-1. [Book a free 30 minute discovery call](https://www.crewstackco.com/book?utm_source=github&utm_medium=readme&utm_campaign=claude-skill-audit).
+I run Claude, ChatGPT, Microsoft Copilot, Copilot Studio, Google Gemini and Perplexity training for teams and small businesses, build skills and automations that are safe to run, and coach individuals 1-1. [Book a free 30 minute discovery call](https://www.crewstackco.com/book?utm_source=github&utm_medium=readme&utm_campaign=claude-github-skill-audit).
+
+## Find me
+
+<p>
+  <a href="https://www.linkedin.com/in/warigo-nganga-mba-2b02a35/"><img src="assets/linkedin.svg" height="22" alt="LinkedIn"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/warigo-nganga-mba-2b02a35/"><b>Follow me on LinkedIn</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://warigonganga.substack.com/subscribe"><img src="assets/substack.svg" height="22" alt="Substack"></a>&nbsp;
+  <a href="https://warigonganga.substack.com/subscribe"><b>Subscribe on Substack</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.crewstackco.com?utm_source=github&utm_medium=readme&utm_campaign=claude-github-skill-audit"><img src="assets/crewstack.png" height="22" alt="CrewStackCo"></a>&nbsp;
+  <a href="https://www.crewstackco.com?utm_source=github&utm_medium=readme&utm_campaign=claude-github-skill-audit"><b>crewstackco.com</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.crewstackco.com/book?utm_source=github&utm_medium=readme&utm_campaign=claude-github-skill-audit"><img src="assets/calendar.svg" height="22" alt="Book a call"></a>&nbsp;
+  <a href="https://www.crewstackco.com/book?utm_source=github&utm_medium=readme&utm_campaign=claude-github-skill-audit"><b>Book a free call</b></a>
+</p>
